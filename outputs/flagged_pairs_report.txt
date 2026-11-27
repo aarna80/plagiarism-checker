@@ -1,0 +1,57 @@
+FLAGGING REPORT  (run 1, 32 documents, threshold 0.30)
+8 of 496 pairs are at or above the threshold.
+
+#1  astronomy_01.txt  <->  astronomy_06.txt   cosine 1.000   angle 0.0 deg
+     shared sentences: 5  (100% of astronomy_01.txt, 100% of astronomy_06.txt)
+       [exact 1.00] A: Stars form when clouds of hydrogen gas collapse under their own gravity and begin fusing atoms at the core.
+       [exact 1.00] A: A light year measures the distance that light travels in one year, which is roughly nine trillion kilometres.
+       [exact 1.00] A: The Milky Way is a spiral galaxy that contains several hundred billion stars and a supermassive black hole at its centre.
+       [exact 1.00] A: Jupiter is the largest planet in the solar system and its great red spot is a storm older than modern telescopes.
+       [exact 1.00] A: Telescopes collect faint light from distant objects, and larger mirrors allow astronomers to see fainter and older galaxies.
+
+#2  climate_02.txt  <->  climate_06.txt   cosine 1.000   angle 0.0 deg
+     shared sentences: 5  (100% of climate_02.txt, 100% of climate_06.txt)
+       [exact 1.00] A: Coral reefs bleach when oceans become too warm, and entire ecosystems of fish collapse with them.
+       [exact 1.00] A: Electric vehicles reduce emissions from transport, especially when the grid supplies power from renewable sources.
+       [exact 1.00] A: The Paris agreement commits nations to keep the rise in average temperature well below two degrees.
+       [exact 1.00] A: Methane from livestock and landfills is a potent greenhouse gas that warms the air faster than carbon dioxide.
+       [exact 1.00] A: Farmers adapt to changing rainfall by planting drought resistant crops and improving irrigation efficiency.
+
+#3  cooking_02.txt  <->  cooking_06.txt   cosine 0.667   angle 48.2 deg
+     shared sentences: 3  (60% of cooking_02.txt, 60% of cooking_06.txt)
+       [exact 1.00] A: Marinating chicken in yoghurt and spices for several hours keeps the meat tender and fragrant when it is grilled.
+       [exact 1.00] A: Whisk egg whites until stiff peaks form, then fold them gently into the batter to keep the soufflé light.
+       [exact 1.00] A: Slow cooked stews improve overnight because the flavours blend and the collagen in the meat turns into silky gelatin.
+
+#4  climate_04.txt  <->  mixed_01.txt   cosine 0.555   angle 56.3 deg
+     shared sentences: 3  (60% of climate_04.txt, 50% of mixed_01.txt)
+       [exact 1.00] A: Scientists measure past climate by studying ice cores, tree rings and sediment layers from lake beds.
+       [exact 1.00] A: Hydrogen produced with renewable electricity could replace coal in steel making and heavy industry.
+       [exact 1.00] A: Wildfires burn larger areas each summer, releasing stored carbon and filling cities with unhealthy smoke.
+
+#5  computing_01.txt  <->  mixed_01.txt   cosine 0.549   angle 56.7 deg
+     shared sentences: 3  (60% of computing_01.txt, 50% of mixed_01.txt)
+       [exact 1.00] A: An algorithm is a finite sequence of instructions that transforms input data into the desired output.
+       [exact 1.00] A: A hash table stores key value pairs and finds a stored item in constant time on average.
+       [exact 1.00] A: Compilers translate source code written by programmers into machine instructions that a processor can execute.
+
+#6  cooking_05.txt  <->  cooking_07.txt   cosine 0.497   angle 60.2 deg
+     shared sentences: 4  (80% of cooking_05.txt, 80% of cooking_07.txt)
+       [paraphrase 0.40] A: Curry pastes begin with fried aromatics, and coconut milk is added later to mellow the heat of the chillies.
+                    B: Curry pastes start with sizzled fragrant vegetables, and coconut milk is stirred in afterwards to soften the heat of the peppers.
+       [paraphrase 0.54] A: A cast iron skillet holds heat evenly and becomes naturally non stick when it is seasoned with thin layers of oil.
+                    B: A cast iron pan retains heat uniformly and becomes over time non stick when it is oiled with light coats of oil.
+       [paraphrase 0.50] A: Poach eggs in barely simmering water with a splash of vinegar so the whites set neatly around the yolk.
+                    B: Gently cook eggs in hardly bubbling water with a dash of vinegar so the egg whites set tidily around the yolk.
+       [paraphrase 0.64] A: Baking powder produces bubbles when it meets moisture and heat, which makes cakes and pancakes rise.
+                    B: Baking powder creates gas when it meets liquid and heat, which makes cakes and pancakes puff up.
+
+#7  computing_05.txt  <->  computing_06.txt   cosine 0.407   angle 66.0 deg
+     shared sentences: 2  (40% of computing_05.txt, 40% of computing_06.txt)
+       [exact 1.00] A: Matrices store grids of numbers, and graphics programs multiply them to rotate and scale three dimensional models.
+       [exact 1.00] A: Relational databases organise information into tables linked by keys and are queried with SQL statements.
+
+#8  football_03.txt  <->  football_06.txt   cosine 0.334   angle 70.5 deg
+     shared sentences: 1  (20% of football_03.txt, 20% of football_06.txt)
+       [paraphrase 0.60] A: Free kicks from outside the area reward players who can bend the ball over the wall and under the crossbar.
+                    B: Free kicks from outside the area favour players who can curl the ball over the barrier and under the bar.

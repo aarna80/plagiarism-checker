@@ -1,0 +1,32 @@
+ORTHOGONALITY DEMONSTRATION  (run 1, 496 document pairs)
+
+Pairs with cosine < 0.1:        439  (88.5%)
+Pairs with dot product exactly 0: 141  (no shared vocabulary -> exactly 90 degrees)
+Smallest / median / mean cosine:  0.000 / 0.018 / 0.049
+
+Angle histogram (degrees -> number of pairs):
+   0-10     2  
+  10-20     0  
+  20-30     0  
+  30-40     0  
+  40-50     1  
+  50-60     2  
+  60-70     2  
+  70-80    16  ##
+  80-90   473  ############################################################
+
+Worked example: astronomy_01.txt and climate_03.txt
+  non-zero entries: 54 and 53; shared words: none
+  <u,v> = 0   cos(theta) = 0.000   theta = 90.0 degrees
+
+Ten most orthogonal pairs:
+  astronomy_01.txt     climate_03.txt       dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     computing_04.txt     dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     computing_05.txt     dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     computing_06.txt     dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     cooking_01.txt       dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     cooking_04.txt       dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     football_02.txt      dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     football_03.txt      dot=0  cos=0.000  angle=90.0
+  astronomy_01.txt     football_04.txt      dot=0  cos=0.000  angle=90.0
+  astronomy_02.txt     computing_03.txt     dot=0  cos=0.000  angle=90.0
